@@ -1,30 +1,30 @@
 /* Interactive Rollout Inspector, Benchmark Charts (arXiv:2611.30145), and Quickstart Tabs for RMR-VLA
  *
- * Every success rate below is the value reported in Tables 2 and 3 of arXiv:2611.30145. Published
- * baselines keep the overall average of their original report, and methods are grouped as the paper
- * groups them: by whether the system uses a high-level reasoning model outside the VLA backbone.
+ * Every success rate below matches Tables 2-6 and Fig. 3 of arXiv:2611.30145. Published baselines
+ * keep the precision and overall average of their original reports, grouped by whether they use
+ * a high-level reasoning model outside the VLA backbone.
  */
 
 const ROBOMME_BARS_DATA = [
   { group: "Without an external reasoning model" },
-  { label: "RMR-VLA + GRPO", val: 66.46, cls: "primary", highlight: true },
-  { label: "RMR-VLA (supervised)", val: 59.71, cls: "secondary", highlight: true },
-  { label: "LTM-π (DreamDojo)", val: 58.54 },
-  { label: "T²Mem", val: 56.83 },
-  { label: "D&R (256 tokens)", val: 50.11 },
-  { label: "Dual-Stream Memory", val: 49.22 },
-  { label: "TacitVLA", val: 48.1 },
-  { label: "FrameSamp+Modul", val: 44.51 },
-  { label: "SAM2Act+ ∗", val: 21.37 },
-  { label: "π0.5", val: 17.93 },
-  { label: "MemoryVLA ∗", val: 7.12 },
+  { label: "RMR-VLA + GRPO", val: 66.46, text: "66.46", cls: "primary", highlight: true },
+  { label: "RMR-VLA (supervised)", val: 59.71, text: "59.71", cls: "secondary", highlight: true },
+  { label: "LTM-π (DreamDojo)", val: 58.54, text: "58.54" },
+  { label: "T²Mem", val: 56.83, text: "56.83" },
+  { label: "D&R (256 tokens)", val: 50.11, text: "50.11" },
+  { label: "Dual-Stream Memory", val: 49.22, text: "49.22" },
+  { label: "TacitVLA", val: 48.1, text: "48.1" },
+  { label: "FrameSamp+Modul", val: 44.51, text: "44.51" },
+  { label: "SAM2Act+ ∗", val: 21.37, text: "21.37" },
+  { label: "π0.5", html: "π<sub>0.5</sub>", val: 17.93, text: "17.93" },
+  { label: "MemoryVLA ∗", val: 7.12, text: "7.12" },
   { group: "With an external reasoning model" },
-  { label: "GAMMA (Qwen3.5-9B)", val: 66.0 },
-  { label: "PonderPounce (9B)", val: 60.83 },
-  { label: "GAMMA (Qwen3.5-0.8B)", val: 57.4 },
-  { label: "PAL (Qwen3-VL-4B)", val: 56.05 },
-  { label: "LoopVLA (Qwen3-VL-4B)", val: 47.17 },
-  { label: "MemER ∗ (Qwen3-VL-4B)", val: 42.38 },
+  { label: "GAMMA (Qwen3.5-9B)", val: 66.0, text: "66.0" },
+  { label: "PonderPounce (Qwen3.5-9B)", val: 60.83, text: "60.83" },
+  { label: "GAMMA (Qwen3.5-0.8B)", val: 57.4, text: "57.4" },
+  { label: "PAL (Qwen3-VL-4B)", val: 56.05, text: "56.05" },
+  { label: "LoopVLA (Qwen3-VL-4B)", val: 47.17, text: "47.17" },
+  { label: "MemER ∗ (Qwen3-VL-4B)", val: 42.38, text: "42.38" },
 ];
 
 const ROBOMME_TASKS_DATA = [
@@ -55,22 +55,22 @@ const ROBOMME_CATEGORY_DATA = [
 
 const LIBERO_BARS_DATA = [
   { group: "Without an external reasoning model" },
-  { label: "RMR-VLA + GRPO", val: 90.08, cls: "primary", highlight: true },
-  { label: "RMR-VLA (supervised)", val: 89.17, cls: "secondary", highlight: true },
-  { label: "ActMem-VLA", val: 80.8 },
-  { label: "LTM-π (DreamDojo)", val: 80.5 },
-  { label: "SmoLSTM", val: 77.5 },
-  { label: "LTM-π (CD-LAM)", val: 74.5 },
-  { label: "π0.5", val: 65.2 },
-  { label: "MemoryVLA", val: 49.5 },
-  { label: "MemoryVAM (UNet)", val: 42.5 },
-  { label: "STVLA", val: 41.0 },
-  { label: "MemoryVAM (DiT)", val: 40.5 },
-  { label: "π0 (reproduced by 2AM) †", val: 37.42 },
-  { label: "GMP", val: 19.5 },
+  { label: "RMR-VLA + GRPO", val: 90.08, text: "90.08", cls: "primary", highlight: true },
+  { label: "RMR-VLA (supervised)", val: 89.17, text: "89.17", cls: "secondary", highlight: true },
+  { label: "ActMem-VLA", val: 80.8, text: "80.8" },
+  { label: "LTM-π (DreamDojo)", val: 80.5, text: "80.5" },
+  { label: "SmoLSTM", val: 77.5, text: "77.5" },
+  { label: "LTM-π (CD-LAM)", val: 74.5, text: "74.5" },
+  { label: "π0.5", html: "π<sub>0.5</sub>", val: 65.2, text: "65.2" },
+  { label: "MemoryVLA", val: 49.5, text: "49.5" },
+  { label: "MemoryVAM (UNet)", val: 42.5, text: "42.5" },
+  { label: "STVLA", val: 41.0, text: "41.0" },
+  { label: "MemoryVAM (DiT)", val: 40.5, text: "40.5" },
+  { label: "π0 (reproduced by 2AM) †", html: "π<sub>0</sub> (reproduced by 2AM) †", val: 37.42, text: "37.42" },
+  { label: "GMP", val: 19.5, text: "19.5" },
   { group: "With an external reasoning model" },
-  { label: "2AM (Qwen3.8-27B) †", val: 63.0 },
-  { label: "HeLM (Qwen2.5-VL-7B)", val: 58.5 },
+  { label: "2AM (Qwen3.8-27B) †", val: 63.0, text: "63.00" },
+  { label: "HeLM (Qwen2.5-VL-7B)", val: 58.5, text: "58.5" },
 ];
 
 const LIBERO_TASKS_DATA = [
@@ -82,16 +82,66 @@ const LIBERO_TASKS_DATA = [
   ["Sequence", "T6: return the bowl (7×)", 95.0, 97.5],
   ["Relation", "T7: swap 2 bowls", 72.5, 64.17],
   ["Relation", "T8: rotate 3 bowls", 51.67, 63.33],
-  ["Occlusion", "T9: object → nearer basket", 100.0, 99.17],
-  ["Occlusion", "T10: object → empty basket", 100.0, 100.0],
+  ["Occlusion", "T9: move filled basket to center", 100.0, 99.17],
+  ["Occlusion", "T10: move empty basket to center", 100.0, 100.0],
+];
+
+// Paper Fig. 3 (Table 3: T1, T3, T5, T6 bowl-return tasks)
+const SCALING_SERIES = [
+  { name: "RMR-VLA + GRPO", color: "#1d4ed8", width: 2.8, dash: "", vals: [99.17, 99.17, 98.33, 97.5], highlight: true },
+  { name: "ActMem-VLA", color: "#d97706", width: 1.8, dash: "5 3", vals: [93.3, 81.1, 95.0, 75.6] },
+  { name: "LTM-π (DreamDojo)", color: "#0e7490", width: 1.8, dash: "5 3", vals: [95.0, 100.0, 90.0, 65.0] },
+  { name: "MemoryVAM (UNet)", color: "#dc2626", width: 1.5, dash: "3 3", vals: [85.0, 90.0, 35.0, 0.0] },
+  { name: "GMP", color: "#9333ea", width: 1.5, dash: "3 3", vals: [85.0, 20.0, 40.0, 0.0] },
+  { name: "MemoryVLA", color: "#64748b", width: 1.5, dash: "2 2", vals: [98.3, 15.0, 3.3, 0.0] },
+];
+
+// Paper Tables 4, 5, and 6 (RoboMME overall success, %)
+const ABLATION_CARDS = [
+  {
+    kicker: "Table 4 · Trace & Recurrence",
+    title: "Recurrence Doubles Success",
+    note: "Supervised variants without GRPO; subgoal correctness m rises from 42.6% to 77.7%.",
+    rows: [
+      { label: "Without recurrence", val: 29.75, sub: "m = 42.6%" },
+      { label: "Subgoal g_t only", html: "Subgoal <em>g</em><sub>t</sub> only", val: 32.08, sub: "m = 54.0%" },
+      { label: "+ state s_t", html: "+ state <em>s</em><sub>t</sub>", val: 48.42, sub: "m = 72.1%" },
+      { label: "+ evidence e_t", html: "+ evidence <em>e</em><sub>t</sub>", val: 55.75, sub: "m = 74.3%" },
+      { label: "+ event v_t (RMR-VLA)", html: "+ event <em>v</em><sub>t</sub> (RMR-VLA)", val: 59.71, sub: "m = 77.7%", highlight: true },
+    ],
+  },
+  {
+    kicker: "Table 5 · Training Schedules",
+    title: "One Backbone, Two Roles",
+    note: "All schedules use equal optimization steps (no GRPO). Joint training preserves both roles.",
+    rows: [
+      { label: "Sequential, single model", val: 8.29 },
+      { label: "Sequential, frozen VLM", val: 27.5 },
+      { label: "Sequential, two models", val: 47.04 },
+      { label: "Joint training throughout", val: 54.88 },
+      { label: "Joint → action-expert FT", val: 59.71, highlight: true },
+    ],
+  },
+  {
+    kicker: "Table 6 · Rollout Feedback",
+    title: "Trace-Level GRPO Refinement",
+    note: "GRPO updates VLM LoRA with the action expert frozen; episode reward adds subgoal correctness m.",
+    rows: [
+      { label: "πRL-style (action expert)", html: "π<sub>RL</sub>-style (action expert)", val: 54.38 },
+      { label: "RMR-VLA (supervised)", val: 59.71, secondary: true },
+      { label: "GRPO, terminal reward", val: 61.38 },
+      { label: "GRPO, episode reward", val: 66.46, highlight: true },
+    ],
+  },
 ];
 
 const CODE_SNIPPETS = {
   python: `from rmr_vla import InferenceConfig, RMRPolicy
 
 # Unified inference API for both RoboMME and LIBERO-Mem
+# Pass either a local model.safetensors path or a Hugging Face repo ID
 cfg = InferenceConfig.for_benchmark("robomme", dtype="bfloat16")
-policy = RMRPolicy("/path/to/robomme/model.safetensors", config=cfg)
+policy = RMRPolicy("Ideny/RMR-VLA-RoboMME", config=cfg)
 policy.reset()
 
 # Append newly observed front-camera frames and proprioception states
@@ -143,6 +193,13 @@ const prevBtn = document.getElementById("btn-prev");
 const nextBtn = document.getElementById("btn-next");
 const traceListEl = document.getElementById("trace-list");
 
+function escapeHtml(text) {
+  return String(text)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;");
+}
+
 function renderBars(containerId, items) {
   const el = document.getElementById(containerId);
   el.innerHTML = items
@@ -151,23 +208,30 @@ function renderBars(containerId, items) {
         return `<div class="bar-group-head">${escapeHtml(item.group)}</div>`;
       }
       const width = Math.max(0.6, Math.min(100, item.val));
+      const labelHtml = item.html || escapeHtml(item.label);
+      const valText = item.text || item.val.toFixed(2);
       return `
     <div class="bar-row">
-      <div class="bar-label ${item.highlight ? "highlight" : ""}" title="${escapeHtml(item.label)}">${escapeHtml(item.label)}</div>
+      <div class="bar-label ${item.highlight ? "highlight" : ""}" title="${escapeHtml(item.label)}">${labelHtml}</div>
       <div class="bar-track"><div class="bar-fill ${item.cls || ""}" style="width:${width}%"></div></div>
-      <div class="bar-val">${item.val.toFixed(2)}%</div>
+      <div class="bar-val">${valText}%</div>
     </div>`;
     })
     .join("");
 }
 
 function renderTables() {
+  const pairCells = (sup, rl) => {
+    const supCls = sup > rl ? "num best-cell" : "num";
+    const rlCls = rl >= sup ? "num best-cell" : "num";
+    return `<td class="${supCls}">${sup.toFixed(2)}</td><td class="${rlCls}">${rl.toFixed(2)}</td>`;
+  };
   const cell = (v) => `<td class="num">${v.toFixed(2)}</td>`;
 
   const rmBody = document.querySelector("#robomme-table tbody");
   rmBody.innerHTML =
     ROBOMME_TASKS_DATA.map(
-      ([cat, name, sup, rl]) => `<tr><td>${cat}</td><td><code>${name}</code></td>${cell(sup)}${cell(rl)}</tr>`
+      ([cat, name, sup, rl]) => `<tr><td>${cat}</td><td><code>${name}</code></td>${pairCells(sup, rl)}</tr>`
     ).join("") +
     ROBOMME_CATEGORY_DATA.map(
       ([cat, sup, rl], i) =>
@@ -178,9 +242,108 @@ function renderTables() {
   const lmBody = document.querySelector("#libero-table tbody");
   lmBody.innerHTML =
     LIBERO_TASKS_DATA.map(
-      ([grp, name, sup, rl]) => `<tr><td>${grp}</td><td>${name}</td>${cell(sup)}${cell(rl)}</tr>`
+      ([grp, name, sup, rl]) => `<tr><td>${grp}</td><td>${name}</td>${pairCells(sup, rl)}</tr>`
     ).join("") +
     `<tr class="total-row"><td colspan="2">10-task average</td>${cell(89.17)}${cell(90.08)}</tr>`;
+}
+
+function renderScalingChart() {
+  const container = document.getElementById("scaling-chart");
+  if (!container) return;
+
+  const W = 480;
+  const H = 205;
+  const pad = { l: 44, r: 30, t: 14, b: 38 };
+  const plotW = W - pad.l - pad.r;
+  const plotH = H - pad.t - pad.b;
+  const xs = [0, 1, 2, 3].map((i) => pad.l + (i / 3) * plotW);
+  const yOf = (v) => pad.t + plotH - (v / 100) * plotH;
+  const xLabels = [
+    ["×1 (T1)", "200 steps"],
+    ["×3 (T3)", "320 steps"],
+    ["×5 (T5)", "450 steps"],
+    ["×7 (T6)", "655 steps"],
+  ];
+
+  const gridLines = [0, 25, 50, 75, 100]
+    .map((v) => {
+      const y = yOf(v);
+      return `
+        <line x1="${pad.l}" y1="${y}" x2="${W - pad.r}" y2="${y}" stroke="${v === 0 ? "#cbd5e1" : "#e2e8f0"}" stroke-width="1" />
+        <text x="${pad.l - 6}" y="${y + 3}" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#64748b">${v}%</text>`;
+    })
+    .join("");
+
+  const xTicks = xs
+    .map(
+      (x, i) => `
+      <line x1="${x}" y1="${H - pad.b}" x2="${x}" y2="${H - pad.b + 4}" stroke="#94a3b8" stroke-width="1" />
+      <text x="${x}" y="${H - pad.b + 16}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#0f172a">${xLabels[i][0]}</text>
+      <text x="${x}" y="${H - pad.b + 29}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.8" fill="#64748b">${xLabels[i][1]}</text>`
+    )
+    .join("");
+
+  const lines = SCALING_SERIES.slice()
+    .reverse()
+    .map((s) => {
+      const pts = s.vals.map((v, i) => `${xs[i].toFixed(1)},${yOf(v).toFixed(1)}`).join(" ");
+      const dots = s.vals
+        .map(
+          (v, i) =>
+            `<circle cx="${xs[i].toFixed(1)}" cy="${yOf(v).toFixed(1)}" r="${s.highlight ? 3.8 : 2.8}" fill="${s.highlight ? s.color : "#ffffff"}" stroke="${s.color}" stroke-width="${s.highlight ? 1.5 : 1.7}" />`
+        )
+        .join("");
+      return `
+        <polyline fill="none" stroke="${s.color}" stroke-width="${s.width}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""} points="${pts}" />
+        ${dots}`;
+    })
+    .join("");
+
+  const legend = SCALING_SERIES.map(
+    (s) => `
+      <span class="scaling-legend-item ${s.highlight ? "highlight" : ""}">
+        <span class="scaling-swatch" style="background:${s.color}"></span>
+        <span>${escapeHtml(s.name)}</span>
+      </span>`
+  ).join("");
+
+  container.innerHTML = `
+    <div class="scaling-legend">${legend}</div>
+    <svg class="scaling-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="LIBERO-Mem bowl-return success rate from 1 to 7 returns">
+      ${gridLines}
+      ${xTicks}
+      ${lines}
+    </svg>`;
+}
+
+function renderAblations() {
+  const el = document.getElementById("ablation-grid");
+  if (!el) return;
+  el.innerHTML = ABLATION_CARDS.map((card) => {
+    const rows = card.rows
+      .map((r) => {
+        const w = Math.max(1, Math.min(100, (r.val / 75) * 100));
+        const cls = r.highlight ? "primary" : r.secondary ? "secondary" : "";
+        return `
+          <div class="abl-row">
+            <div class="abl-row-top">
+              <span class="abl-label ${r.highlight ? "highlight" : ""}">${r.html || escapeHtml(r.label)}</span>
+              <span class="abl-val ${r.highlight ? "highlight" : ""}">
+                ${r.sub ? `<span class="abl-sub">${escapeHtml(r.sub)}</span>` : ""}${r.val.toFixed(2)}%
+              </span>
+            </div>
+            <div class="abl-track"><div class="abl-fill ${cls}" style="width:${w.toFixed(1)}%"></div></div>
+          </div>`;
+      })
+      .join("");
+    return `
+      <div class="card ablation-card">
+        <div class="ablation-kicker">${escapeHtml(card.kicker)}</div>
+        <h4>${escapeHtml(card.title)}</h4>
+        <div class="abl-list">${rows}</div>
+        <p class="ablation-note">${escapeHtml(card.note)}</p>
+      </div>`;
+  }).join("");
 }
 
 function currentEnvFrame() {
@@ -269,6 +432,10 @@ function syncUI(forcedFrame) {
   document.getElementById("field-e").textContent = rec.event || "—";
   document.getElementById("field-s").textContent = rec.memory || "—";
   document.getElementById("field-g").textContent = rec.subgoal || "—";
+
+  const hasEvent = Boolean(rec.event && rec.event !== "none");
+  document.getElementById("field-row-e").classList.toggle("event-fired", hasEvent);
+
   drawCrosshairs(rec.coords);
 
   const items = traceListEl.querySelectorAll(".trace-item");
@@ -304,7 +471,8 @@ function loadCase(c) {
   const total = Math.max(1, c.total_frames - 1);
   const ticks = c.trace.map((rec) => {
     const pct = (rec.frame / total) * 100;
-    return `<span class="scrubber-tick" style="left:${pct.toFixed(2)}%"></span>`;
+    const isEvent = rec.event && rec.event !== "none";
+    return `<span class="scrubber-tick${isEvent ? " event-tick" : ""}" style="left:${pct.toFixed(2)}%"></span>`;
   });
   if (c.exec_start > 0) {
     const pct = (c.exec_start / total) * 100;
@@ -314,17 +482,22 @@ function loadCase(c) {
 
   // Render full clickable trace list
   traceListEl.innerHTML = c.trace
-    .map(
-      (rec, i) => `
-      <button class="trace-item" data-idx="${i}" type="button">
+    .map((rec, i) => {
+      const hasEvent = rec.event && rec.event !== "none";
+      const eventChip = hasEvent
+        ? `<div class="trace-item-event">${escapeHtml(rec.event)}</div>`
+        : "";
+      return `
+      <button class="trace-item${hasEvent ? " has-event" : ""}" data-idx="${i}" type="button">
         <div class="trace-item-meta">
           <span>Cycle #${i + 1} &middot; t=${rec.frame}${rec.phase ? ` &middot; ${rec.phase}` : ""}</span>
           <span>${rec.coords && rec.coords.length ? rec.coords.map(([y, x]) => `<${y},${x}>`).join(" ") : ""}</span>
         </div>
+        ${eventChip}
         <div class="trace-item-g">${escapeHtml(rec.subgoal || "—")}</div>
         <div class="trace-item-s">${escapeHtml(rec.memory || "")}</div>
-      </button>`
-    )
+      </button>`;
+    })
     .join("");
 
   traceListEl.querySelectorAll(".trace-item").forEach((btn) => {
@@ -340,13 +513,6 @@ function loadCase(c) {
   });
 
   syncUI(0);
-}
-
-function escapeHtml(text) {
-  return String(text)
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
 }
 
 function renderCasePills() {
@@ -485,7 +651,7 @@ function inspectorInView() {
   return box.bottom > 0 && box.top < window.innerHeight;
 }
 
-// The hero clip is decorative, so it stays paused when the visitor asks for reduced motion.
+// Keep the hero loop paused when the visitor prefers reduced motion.
 function setupTeaser() {
   const teaser = document.getElementById("teaser-video");
   if (teaser && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -498,6 +664,8 @@ async function init() {
   renderBars("robomme-bars", ROBOMME_BARS_DATA);
   renderBars("libero-bars", LIBERO_BARS_DATA);
   renderTables();
+  renderScalingChart();
+  renderAblations();
   setupControls();
   setupTeaser();
 
@@ -512,7 +680,7 @@ async function init() {
   } catch (err) {
     document.getElementById("case-title").textContent = "Rollout assets unavailable";
     document.getElementById("case-instruction").textContent =
-      "Serve docs/ over HTTP (e.g., python -m http.server -d docs) to view the interactive rollouts.";
+      "Serve this directory over HTTP (e.g., python3 -m http.server 8080) to load the interactive rollouts.";
   }
 }
 

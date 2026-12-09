@@ -3,7 +3,7 @@
   "benchmark": "libero_mem",
   "benchmark_label": "LIBERO-Mem",
   "task": "Task 6 (7x Repeat)",
-  "category": "Long-Horizon Counting",
+  "category": "Sequence",
   "subtitle": "7-Cycle Repetitive Pick & Place",
   "instruction": "pick up the bowl and place it on the plate 7 times",
   "episode": 109,

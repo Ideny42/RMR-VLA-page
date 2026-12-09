@@ -3,7 +3,7 @@
   "benchmark": "libero_mem",
   "benchmark_label": "LIBERO-Mem",
   "task": "Task 10 (Empty Basket)",
-  "category": "Spatial Reference",
+  "category": "Occlusion",
   "subtitle": "Spatial Memory & Empty Basket Selection",
   "instruction": "put the cream cheese in the nearest basket and place the empty basket in the center",
   "episode": 102,
@@ -302,17 +302,8 @@
       "observation": "still",
       "event": "none",
       "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2",
-      "subgoal": "still | Event: none | Memory: step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2 | Subgoal: done",
-      "coords": [
-        [
-          134,
-          82
-        ],
-        [
-          158,
-          127
-        ]
-      ]
+      "subgoal": "done",
+      "coords": []
     },
     {
       "frame": 352,

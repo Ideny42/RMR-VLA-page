@@ -3,7 +3,7 @@
   "benchmark": "libero_mem",
   "benchmark_label": "LIBERO-Mem",
   "task": "Task 8 (Rotate 3 Bowls)",
-  "category": "State Permutation",
+  "category": "Relation",
   "subtitle": "3-Bowl Cyclic Rotation",
   "instruction": "rotate the 3 bowls on their plates from left to right using the empty plate",
   "episode": 112,

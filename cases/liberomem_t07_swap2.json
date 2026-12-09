@@ -3,7 +3,7 @@
   "benchmark": "libero_mem",
   "benchmark_label": "LIBERO-Mem",
   "task": "Task 7 (Swap 2 Bowls)",
-  "category": "State Permutation",
+  "category": "Relation",
   "subtitle": "2-Bowl Swap via Buffer Plate",
   "instruction": "swap the 2 bowls on their plates using the empty plate",
   "episode": 105,
