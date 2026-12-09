@@ -1,0 +1,550 @@
+{
+  "id": "liberomem_t06_repeat7",
+  "benchmark": "libero_mem",
+  "benchmark_label": "LIBERO-Mem",
+  "task": "Task 6 (7x Repeat)",
+  "category": "Long-Horizon Counting",
+  "subtitle": "7-Cycle Repetitive Pick & Place",
+  "instruction": "pick up the bowl and place it on the plate 7 times",
+  "episode": 109,
+  "split": "unseen",
+  "difficulty": "unseen layout",
+  "success": true,
+  "exec_start": 0,
+  "total_frames": 655,
+  "fps": 25,
+  "frame_stride": 2,
+  "video": "cases/liberomem_t06_repeat7.mp4",
+  "poster": "cases/liberomem_t06_repeat7_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the bottle <183,88> on plate 2; the bowl <148,138> on plate 1; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "pick up the bowl at <148,138> (1 of 7) until picked up",
+      "coords": [
+        [
+          148,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the bottle <183,88> on plate 2; the bowl <148,138> on plate 1; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "pick up the bowl at <148,138> (1 of 7) until picked up",
+      "coords": [
+        [
+          148,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 32,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the bottle <183,88> on plate 2; the bowl <148,138> on plate 1; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "pick up the bowl at <148,138> (1 of 7) until picked up",
+      "coords": [
+        [
+          148,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 48,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the bottle <183,88> on plate 2; the bowl <148,138> on plate 1; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "pick up the bowl at <148,138> (1 of 7) until picked up",
+      "coords": [
+        [
+          148,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 64,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the bottle <183,88> on plate 2; the bowl <148,136> on plate 1 held; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "pick up the bowl at <148,136> (1 of 7) until picked up",
+      "coords": [
+        [
+          148,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 80,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 1; the bottle <183,88> on plate 2; the bowl <131,136> held; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "place the bowl on plate 1 at <149,138> (1 of 7) until placed",
+      "coords": [
+        [
+          149,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 96,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; the bottle <183,88> on plate 2; the bowl <134,134> held; plate 1 <149,138>; plate 2 <184,88>; plate 3 <189,142>; placed 0 of 7",
+      "subgoal": "place the bowl on plate 1 at <149,138> (1 of 7) until placed",
+      "coords": [
+        [
+          149,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 112,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 2; the bottle <183,88> on plate 2; the bowl <153,135> on plate 1 held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <189,142>; placed 1 of 7",
+      "subgoal": "pick up the bowl at <153,135> (2 of 7) until picked up",
+      "coords": [
+        [
+          153,
+          135
+        ]
+      ]
+    },
+    {
+      "frame": 128,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the bottle <183,88> on plate 2; the bowl <154,135> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 1 of 7",
+      "subgoal": "pick up the bowl at <154,135> (2 of 7) until picked up",
+      "coords": [
+        [
+          154,
+          135
+        ]
+      ]
+    },
+    {
+      "frame": 144,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the bottle <183,88> on plate 2; the bowl <144,133> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 1 of 7",
+      "subgoal": "pick up the bowl at <144,133> (2 of 7) until picked up",
+      "coords": [
+        [
+          144,
+          133
+        ]
+      ]
+    },
+    {
+      "frame": 160,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 3; the bottle <183,88> on plate 2; the bowl <135,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 1 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (2 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 176,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 4; the bottle <183,88> on plate 2; the bowl <154,136> on plate 1 held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 2 of 7",
+      "subgoal": "pick up the bowl at <154,136> (3 of 7) until picked up",
+      "coords": [
+        [
+          154,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 192,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 5; the bottle <183,88> on plate 2; the bowl <140,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 2 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (3 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 208,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 5; the bottle <183,88> on plate 2; the bowl <139,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 2 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (3 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 224,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 6; the bottle <183,88> on plate 2; the bowl <152,137> on plate 1 held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 3 of 7",
+      "subgoal": "pick up the bowl at <152,137> (4 of 7) until picked up",
+      "coords": [
+        [
+          152,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 240,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 6; the bottle <183,88> on plate 2; the bowl <152,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 3 of 7",
+      "subgoal": "pick up the bowl at <152,137> (4 of 7) until picked up",
+      "coords": [
+        [
+          152,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 256,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 6; the bottle <183,88> on plate 2; the bowl <146,136> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 3 of 7",
+      "subgoal": "pick up the bowl at <146,136> (4 of 7) until picked up",
+      "coords": [
+        [
+          146,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 272,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 7; the bottle <183,88> on plate 2; the bowl <132,136> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 3 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (4 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 288,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; the bottle <183,88> on plate 2; the bowl <151,136> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 3 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (4 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 304,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 8; the bottle <183,88> on plate 2; the bowl <152,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 4 of 7",
+      "subgoal": "pick up the bowl at <152,137> (5 of 7) until picked up",
+      "coords": [
+        [
+          152,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 320,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 8; the bottle <183,88> on plate 2; the bowl <150,135> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 4 of 7",
+      "subgoal": "pick up the bowl at <150,135> (5 of 7) until picked up",
+      "coords": [
+        [
+          150,
+          135
+        ]
+      ]
+    },
+    {
+      "frame": 336,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 9; the bottle <183,88> on plate 2; the bowl <131,136> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 4 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (5 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 352,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 9; the bottle <183,88> on plate 2; the bowl <138,136> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 4 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (5 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 368,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 10; the bottle <183,88> on plate 2; the bowl <152,136> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 5 of 7",
+      "subgoal": "pick up the bowl at <152,136> (6 of 7) until picked up",
+      "coords": [
+        [
+          152,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 384,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 10; the bottle <183,88> on plate 2; the bowl <152,136> on plate 1 held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 5 of 7",
+      "subgoal": "pick up the bowl at <152,136> (6 of 7) until picked up",
+      "coords": [
+        [
+          152,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 400,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 10; the bottle <183,88> on plate 2; the bowl <138,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 5 of 7",
+      "subgoal": "pick up the bowl at <138,137> (6 of 7) until picked up",
+      "coords": [
+        [
+          138,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 416,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 11; the bottle <183,88> on plate 2; the bowl <135,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 5 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (6 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 432,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 12; the bottle <183,88> on plate 2; the bowl <151,136> on plate 1 held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 6 of 7",
+      "subgoal": "pick up the bowl at <151,136> (7 of 7) until picked up",
+      "coords": [
+        [
+          151,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 448,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 12; the bottle <183,88> on plate 2; the bowl <151,136> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 6 of 7",
+      "subgoal": "pick up the bowl at <151,136> (7 of 7) until picked up",
+      "coords": [
+        [
+          151,
+          136
+        ]
+      ]
+    },
+    {
+      "frame": 464,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 12; the bottle <183,88> on plate 2; the bowl <142,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <185,136>; placed 6 of 7",
+      "subgoal": "pick up the bowl at <142,137> (7 of 7) until picked up",
+      "coords": [
+        [
+          142,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 480,
+      "phase": null,
+      "observation": "done: picked up the bowl",
+      "event": "none",
+      "memory": "step 13; the bottle <183,88> on plate 2; the bowl <132,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 6 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (7 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 496,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 13; the bottle <183,88> on plate 2; the bowl <152,137> held; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 6 of 7",
+      "subgoal": "place the bowl on plate 1 at <159,138> (7 of 7) until placed",
+      "coords": [
+        [
+          159,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 512,
+      "phase": null,
+      "observation": "done: placed the bowl on plate 1",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <199,156>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 528,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 544,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 560,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 576,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 592,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 608,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 624,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 640,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 14; the bottle <183,88> on plate 2; the bowl <153,137> on plate 1; plate 1 <159,138>; plate 2 <184,88>; plate 3 <179,136>; placed 7 of 7",
+      "subgoal": "done",
+      "coords": []
+    }
+  ]
+}

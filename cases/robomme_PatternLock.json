@@ -1,0 +1,138 @@
+{
+  "id": "robomme_PatternLock",
+  "benchmark": "robomme",
+  "benchmark_label": "RoboMME",
+  "task": "PatternLock",
+  "category": "Imitation",
+  "subtitle": "Sequential Pattern Imitation",
+  "instruction": "watch the video carefully, then use the stick attached to the robot to retrace the same pattern",
+  "episode": 0,
+  "split": "test",
+  "difficulty": "easy",
+  "success": true,
+  "exec_start": 86,
+  "total_frames": 184,
+  "fps": 30,
+  "frame_stride": 2,
+  "video": "cases/robomme_PatternLock.mp4",
+  "poster": "cases/robomme_PatternLock_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 16,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 32,
+      "phase": "watch",
+      "observation": "shown: move right",
+      "event": "none",
+      "memory": "step 0; pattern: right",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 48,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; pattern: right",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 64,
+      "phase": "watch",
+      "observation": "shown: move forward-right",
+      "event": "none",
+      "memory": "step 0; pattern: right, forward-right",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 80,
+      "phase": "watch",
+      "observation": "shown: move left",
+      "event": "none",
+      "memory": "step 0; pattern: right, forward-right, left",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 86,
+      "phase": "act",
+      "observation": "shown: move left",
+      "event": "none",
+      "memory": "step 0; pattern: right, forward-right, left, left; next 1",
+      "subgoal": "move right until reached",
+      "coords": []
+    },
+    {
+      "frame": 102,
+      "phase": "act",
+      "observation": "done: reached",
+      "event": "none",
+      "memory": "step 1; pattern: right, forward-right, left, left; next 2",
+      "subgoal": "move right until reached",
+      "coords": []
+    },
+    {
+      "frame": 118,
+      "phase": "act",
+      "observation": "done: reached",
+      "event": "none",
+      "memory": "step 2; pattern: right, forward-right, left, left; next 3",
+      "subgoal": "move forward-right until reached",
+      "coords": []
+    },
+    {
+      "frame": 134,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; pattern: right, forward-right, left, left; next 3",
+      "subgoal": "move forward-right until reached",
+      "coords": []
+    },
+    {
+      "frame": 150,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; pattern: right, forward-right, left, left; next 3",
+      "subgoal": "move forward-right until reached",
+      "coords": []
+    },
+    {
+      "frame": 166,
+      "phase": "act",
+      "observation": "done: reached",
+      "event": "none",
+      "memory": "step 3; pattern: right, forward-right, left, left; next 4",
+      "subgoal": "move left until reached",
+      "coords": []
+    },
+    {
+      "frame": 182,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 3; pattern: right, forward-right, left, left; next 4",
+      "subgoal": "move left until reached",
+      "coords": []
+    }
+  ]
+}

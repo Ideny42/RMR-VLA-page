@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models</title>
+  <meta name="description" content="Project page for RMR-VLA (arXiv:2611.30145): recurrent memory reasoning inside a single pi-0.5 vision-language-action model. Interactive closed-loop rollouts, method overview, and RoboMME / LIBERO-Mem results." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="canonical" href="https://ideny42.github.io/RMR-VLA-page/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models" />
+  <meta property="og:description" content="Recurrent memory reasoning inside a single pi-0.5 VLA, with no external reasoning model. 66.46% on RoboMME and 90.08% on LIBERO-Mem." />
+  <meta property="og:image" content="https://ideny42.github.io/RMR-VLA-page/cases/robomme_ButtonUnmaskSwap_poster.jpg" />
+  <meta property="og:image:alt" content="Closed-loop RMR-VLA rollout on the RoboMME ButtonUnmaskSwap task." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models" />
+  <meta name="twitter:description" content="Recurrent memory reasoning inside a single pi-0.5 VLA, with no external reasoning model." />
+  <meta name="twitter:image" content="https://ideny42.github.io/RMR-VLA-page/cases/robomme_ButtonUnmaskSwap_poster.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" />
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">R</span>
+        <span>RMR-VLA</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#inspector">Rollouts</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#quickstart">Inference</a>
+        <a href="#citation">BibTeX</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-eyebrow">arXiv:2611.30145 &middot; Single-Model Recurrent Memory VLA</div>
+        <h1>RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models</h1>
+        <p class="hero-authors">
+          Yiheng Du<sup>*</sup>, Jingqi Tian<sup>*</sup>, Xu Jiang, Jiexuan Zhang, Shuyu Wang, Zecheng Tang, Jian Zhang
+        </p>
+        <p class="hero-note"><sup>*</sup> Equal contribution &middot; Inference code, model checkpoints, and interactive closed-loop rollouts</p>
+
+        <div class="hero-actions">
+          <a class="pill-btn primary" href="https://arxiv.org/abs/2611.30145" target="_blank" rel="noopener">
+            <span>arXiv Paper</span>
+          </a>
+          <a class="pill-btn" href="https://github.com/Ideny42/RMR-VLA" target="_blank" rel="noopener">
+            <span>Code</span>
+          </a>
+          <a class="pill-btn" href="https://huggingface.co/Ideny/RMR-VLA-RoboMME" target="_blank" rel="noopener">
+            <span>Weights</span>
+          </a>
+          <a class="pill-btn" href="#results">
+            <span>Results</span>
+          </a>
+          <a class="pill-btn" href="#citation">
+            <span>BibTeX</span>
+          </a>
+        </div>
+
+        <p class="hero-abstract">
+          <strong>RMR-VLA</strong> introduces explicit recurrent memory reasoning inside a
+          <strong>single &pi;<sub>0.5</sub> VLA</strong>&mdash;with no external reasoning model.
+          Every 16 environment steps, the VLM reads a 32-frame visual history together with its prior
+          state and subgoal to emit a structured four-field trace
+          (<code>Observation | Event | Memory | Subgoal</code>), then conditions its action expert on the
+          grounded subgoal to predict continuous actions. Only the state and subgoal cross a cycle boundary,
+          so the context length stays constant however long the episode runs.
+        </p>
+
+        <figure class="hero-teaser">
+          <div class="teaser-frame">
+            <video id="teaser-video" autoplay muted loop playsinline preload="metadata"
+                   poster="cases/robomme_ButtonUnmaskSwap_poster.jpg"
+                   src="cases/robomme_ButtonUnmaskSwap.mp4"
+                   aria-label="RMR-VLA solving the RoboMME ButtonUnmaskSwap task: cups cover three cubes and then swap, and the robot lifts the cup now hiding the requested cube."></video>
+            <span class="teaser-tag">RoboMME &middot; ButtonUnmaskSwap &middot; released checkpoint</span>
+          </div>
+          <figcaption>
+            Cups cover three cubes and then swap positions while the robot presses buttons. The trace records
+            the swap and the cubes' new locations, so the robot still lifts the cup that hides the requested
+            cube after every visual cue has gone.
+          </figcaption>
+        </figure>
+
+        <div class="metrics-strip">
+          <div class="metric-tile">
+            <div class="metric-val">66.46<span class="unit">%</span></div>
+            <div class="metric-label">RoboMME 16-task overall &mdash; best among compared methods</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-val">79.83<span class="unit">%</span></div>
+            <div class="metric-label">RoboMME Reference &mdash; highest reported average</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-val">90.08<span class="unit">%</span></div>
+            <div class="metric-label">LIBERO-Mem 10-task overall (&ge;97.5% on 1&times;&ndash;7&times; returns)</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-val">1<span class="unit">&times; &pi;<sub>0.5</sub></span></div>
+            <div class="metric-label">Shared weights &middot; no external reasoning model</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Interactive Element: Live-Crosshair Memory Reasoning Inspector -->
+    <section class="section" id="inspector">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Interactive Closed-Loop Rollouts</div>
+            <h2>Live Memory Reasoning &amp; Visual Grounding Inspector</h2>
+            <p class="section-desc">
+              Every video below is a real closed-loop rollout generated by the released RMR-VLA checkpoints.
+              Watch the live <code>&lt;y,x&gt;</code> target reticle track the model's generated subgoal over
+              the third-person camera, or click any reasoning step in the timeline to seek directly to that cycle.
+            </p>
+          </div>
+          <div class="bench-tabs" role="tablist" aria-label="Benchmark">
+            <button class="bench-tab active" data-bench="robomme" role="tab" aria-selected="true">RoboMME (4 cases)</button>
+            <button class="bench-tab" data-bench="libero_mem" role="tab" aria-selected="false">LIBERO-Mem (4 cases)</button>
+          </div>
+        </div>
+
+        <div class="case-pills" id="case-pills" role="tablist" aria-label="Rollout Case"></div>
+
+        <div class="inspector">
+          <div class="inspector-head">
+            <div class="inspector-task-title">
+              <span class="inspector-task-name" id="case-title">Loading rollout...</span>
+              <span class="status-badge" id="case-status">SUCCESS</span>
+              <span class="meta-chip" id="case-meta"></span>
+            </div>
+            <div class="inspector-instruction">
+              <strong>Instruction:</strong> <span id="case-instruction">&mdash;</span>
+            </div>
+          </div>
+
+          <div class="inspector-grid">
+            <div class="video-pane">
+              <div class="stage-wrap">
+                <video id="rollout-video" playsinline preload="metadata" muted
+                       aria-label="Closed-loop rollout of the selected case, third-person and wrist cameras side by side"></video>
+                <div class="cam-labels">
+                  <span class="cam-label">Third-Person Camera (256&times;256)</span>
+                  <span class="cam-label right">Wrist Camera (256&times;256)</span>
+                </div>
+                <span class="phase-badge" id="phase-badge">act</span>
+                <svg class="crosshair-layer" id="crosshair-svg" viewBox="0 0 256 256" preserveAspectRatio="none" aria-hidden="true"></svg>
+              </div>
+
+              <div class="transport">
+                <div class="scrubber-wrap">
+                  <div class="scrubber-ticks" id="scrubber-ticks"></div>
+                  <input class="scrubber" id="video-scrubber" type="range" min="0" max="1000" value="0" aria-label="Timeline scrubber" />
+                </div>
+                <div class="transport-row">
+                  <div class="transport-group">
+                    <button class="ctrl-btn primary" id="btn-play" type="button">Play</button>
+                    <button class="ctrl-btn" id="btn-prev" type="button" title="Previous 16-step write cycle">&minus;16 step</button>
+                    <button class="ctrl-btn" id="btn-next" type="button" title="Next 16-step write cycle">+16 step</button>
+                  </div>
+                  <div class="transport-group">
+                    <button class="ctrl-btn speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+                    <button class="ctrl-btn speed-btn active-speed" data-speed="1" type="button">1&times;</button>
+                    <button class="ctrl-btn speed-btn" data-speed="2" type="button">2&times;</button>
+                  </div>
+                  <div class="transport-group">
+                    <label class="toggle-label">
+                      <input type="checkbox" id="toggle-crosshair" checked />
+                      <span>Show &lt;y,x&gt; reticle</span>
+                    </label>
+                    <span class="frame-readout" id="frame-readout">t = 0 / 0</span>
+                  </div>
+                </div>
+                <p class="transport-hint">
+                  With the inspector in view: <kbd>Space</kbd> plays or pauses,
+                  <kbd>&larr;</kbd> and <kbd>&rarr;</kbd> step between write cycles.
+                </p>
+              </div>
+
+              <div class="active-trace-card">
+                <div class="active-trace-head">
+                  <span id="active-cycle-label">Active Write Pass &middot; Frame 0</span>
+                  <span id="active-coords-label"></span>
+                </div>
+                <div class="field-grid">
+                  <div class="field-row">
+                    <span class="field-tag o">Observation</span>
+                    <span class="field-text" id="field-o">&mdash;</span>
+                  </div>
+                  <div class="field-row">
+                    <span class="field-tag e">Event</span>
+                    <span class="field-text" id="field-e">&mdash;</span>
+                  </div>
+                  <div class="field-row">
+                    <span class="field-tag s">Memory</span>
+                    <span class="field-text" id="field-s">&mdash;</span>
+                  </div>
+                  <div class="field-row">
+                    <span class="field-tag g">Subgoal</span>
+                    <span class="field-text" id="field-g">&mdash;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="trace-pane">
+              <div class="trace-pane-head">
+                <span>Recurrent Reasoning Timeline</span>
+                <span class="trace-pane-sub" id="trace-count">0 cycles</span>
+              </div>
+              <div class="trace-list" id="trace-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Method Architecture -->
+    <section class="section" id="method">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Two-Pass Shared-Weight Inference</div>
+            <h2>How RMR-VLA Reasons and Acts Inside One Backbone</h2>
+            <p class="section-desc">
+              A single &pi;<sub>0.5</sub> checkpoint executes both recurrent memory updates and closed-loop
+              continuous control every 16 environment steps, carrying only compact text across cycles.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <svg class="arch-svg" viewBox="0 0 1060 310" role="img" aria-label="RMR-VLA two-pass inference architecture diagram">
+            <defs>
+              <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+              </marker>
+              <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+              </marker>
+              <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c" />
+              </marker>
+            </defs>
+
+            <!-- Inputs column -->
+            <rect x="14" y="24" width="236" height="66" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+            <text x="28" y="48" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#0f172a">32-Frame Visual History</text>
+            <text x="28" y="68" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#475569">32&times;16 = 512 tokens, + I_0 and I_t</text>
+
+            <rect x="14" y="106" width="236" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+            <text x="28" y="130" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Proprioception Window</text>
+            <text x="28" y="149" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#475569">5 steps: t&minus;16, &minus;12, &minus;8, &minus;4, t</text>
+
+            <rect x="14" y="180" width="236" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+            <text x="28" y="204" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">Recurrent Memory Carry</text>
+            <text x="28" y="224" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#1e40af">Prev Memory (S) | Subgoal (G)</text>
+
+            <!-- Pass 1: Write Pass -->
+            <rect x="292" y="42" width="236" height="176" rx="12" fill="#0f172a" />
+            <text x="312" y="72" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#93c5fd">PASS 1 &middot; EVERY 16 STEPS</text>
+            <text x="312" y="98" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Write Pass (VLM)</text>
+            <text x="312" y="122" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#cbd5e1">Shared &pi;0.5 PaliGemma backbone</text>
+            <text x="312" y="142" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#cbd5e1">Greedy KV-cached decoding</text>
+            <rect x="312" y="160" width="196" height="40" rx="7" fill="#1e293b" stroke="#334155" />
+            <text x="324" y="184" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#f8fafc">O | E | S | G (&lt;y,x&gt;)</text>
+
+            <!-- Connectors inputs -> Write Pass -->
+            <path d="M 250 57 L 288 86" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#arrow-ink)" />
+            <path d="M 250 135 L 288 135" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#arrow-ink)" />
+            <path d="M 250 212 L 288 182" stroke="#1d4ed8" stroke-width="1.8" fill="none" marker-end="url(#arrow-accent)" />
+
+            <!-- Structured Trace Junction -->
+            <rect x="574" y="48" width="194" height="164" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+            <text x="590" y="74" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Structured Trace</text>
+            <rect x="590" y="86" width="162" height="24" rx="5" fill="#ecfeff" />
+            <text x="598" y="102" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#0e7490">O: visual evidence</text>
+            <rect x="590" y="116" width="162" height="24" rx="5" fill="#fffbeb" />
+            <text x="598" y="132" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#b45309">E: typed event</text>
+            <rect x="590" y="146" width="162" height="24" rx="5" fill="#eff6ff" />
+            <text x="598" y="162" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1d4ed8">S: task state</text>
+            <rect x="590" y="176" width="162" height="24" rx="5" fill="#fff1f2" />
+            <text x="598" y="192" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#be123c">G: target &lt;y,x&gt;</text>
+
+            <path d="M 528 130 L 570 130" stroke="#475569" stroke-width="1.8" fill="none" marker-end="url(#arrow-ink)" />
+
+            <!-- Recurrent feedback loop S, G -> Prev Memory -->
+            <path d="M 671 212 L 671 278 L 128 278 L 128 248" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow-accent)" />
+            <text x="315" y="296" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1d4ed8">Recurrent carry to cycle t + 16 (S and G only &mdash; constant context length)</text>
+
+            <!-- Pass 2: Act Pass -->
+            <rect x="816" y="42" width="228" height="176" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+            <text x="834" y="72" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1d4ed8">PASS 2 &middot; ACTION EXPERT</text>
+            <text x="834" y="98" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Act Pass (Flow)</text>
+            <text x="834" y="122" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#475569">Front + Wrist RGB + State</text>
+            <text x="834" y="142" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#475569">10-step flow matching</text>
+            <rect x="834" y="160" width="192" height="40" rx="7" fill="#eff6ff" stroke="#bfdbfe" />
+            <text x="846" y="184" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#1d4ed8">20-step chunk (exec 16)</text>
+
+            <!-- G -> Act Pass -->
+            <path d="M 768 188 L 812 188" stroke="#be123c" stroke-width="2" fill="none" marker-end="url(#arrow-rose)" />
+          </svg>
+
+          <div class="anatomy-grid">
+            <div class="anatomy-item">
+              <span class="field-tag o">O &middot; Evidence</span>
+              <h4>What the Frames Show</h4>
+              <p>Reports motion, contact, and completion cues observed across the recent 32-frame window.</p>
+              <div class="anatomy-example">done: pressed left button</div>
+            </div>
+            <div class="anatomy-item">
+              <span class="field-tag e">E &middot; Event</span>
+              <h4>What Has Changed</h4>
+              <p>Names memory-altering transitions such as covering, swapping, highlighting, or target arrival.</p>
+              <div class="anatomy-example">swap#1 slot1-slot2</div>
+            </div>
+            <div class="anatomy-item">
+              <span class="field-tag s">S &middot; State</span>
+              <h4>What Holds Now</h4>
+              <p>Maintains object identities, image coordinates, repetition counts, and sequence progress across cycles.</p>
+              <div class="anatomy-example">step 2; slot1 &lt;94,168&gt; red; placed 2 of 7</div>
+            </div>
+            <div class="anatomy-item">
+              <span class="field-tag g">G &middot; Subgoal</span>
+              <h4>What to Do Next</h4>
+              <p>Grounds the next operation in exact <code>&lt;y,x&gt;</code> pixel space together with its completion condition.</p>
+              <div class="anatomy-example">pick up the container at &lt;94,168&gt;</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benchmark Results -->
+    <section class="section" id="results">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Paper Evaluation Results (arXiv:2611.30145)</div>
+            <h2>Benchmark Performance Across RoboMME &amp; LIBERO-Mem</h2>
+            <p class="section-desc">
+              Task success rates (%, &uarr;) as reported in Tables 2 and 3 of
+              <a href="https://arxiv.org/abs/2611.30145" target="_blank" rel="noopener">arXiv:2611.30145</a>.
+              Following the official protocols, 50 episodes are evaluated per RoboMME task and 40 per
+              LIBERO-Mem task, averaged over tasks and three evaluation runs.
+            </p>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <div class="card">
+            <div class="chart-title">
+              <h3>RoboMME (16 tasks)</h3>
+              <span class="chart-sub">Official test split &middot; 50 ep/task &times; 3 runs</span>
+            </div>
+            <div class="bar-list" id="robomme-bars"></div>
+            <div class="task-table-wrap">
+              <table class="data-table" id="robomme-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th>Task</th>
+                    <th class="num">Supervised</th>
+                    <th class="num">+ GRPO</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="chart-title">
+              <h3>LIBERO-Mem (10 tasks)</h3>
+              <span class="chart-sub">Official protocol &middot; 40 ep/task &times; 3 runs</span>
+            </div>
+            <div class="bar-list" id="libero-bars"></div>
+            <div class="task-table-wrap">
+              <table class="data-table" id="libero-table">
+                <thead>
+                  <tr>
+                    <th>Group</th>
+                    <th>Task</th>
+                    <th class="num">Supervised</th>
+                    <th class="num">+ GRPO</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <p class="footnotes">
+          Published baselines keep the overall average of their original report, under their own evaluation
+          protocols. On RoboMME, &lowast; marks evaluations run by the RoboMME authors. On LIBERO-Mem,
+          &dagger; marks relaxed success: completing the full ordered goal before further repetition.
+          Each LIBERO-Mem method is listed at its best reported average with the matching task scores.
+        </p>
+      </div>
+    </section>
+
+    <!-- Inference Quickstart -->
+    <section class="section" id="quickstart">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Open-Source Inference</div>
+            <h2>Quickstart &amp; Reproducible Evaluation</h2>
+            <p class="section-desc">
+              Runs directly on top of vanilla upstream <code>mme_vla_suite</code> and <code>openpi</code>
+              with zero source patches required.
+            </p>
+          </div>
+        </div>
+
+        <div class="code-box">
+          <div class="code-bar">
+            <div class="code-tabs" role="tablist">
+              <button class="code-tab active" data-code="python" type="button">Python API</button>
+              <button class="code-tab" data-code="robomme" type="button">RoboMME Eval</button>
+              <button class="code-tab" data-code="libero" type="button">LIBERO-Mem Eval</button>
+            </div>
+            <button class="copy-btn" id="btn-copy-code" type="button">Copy</button>
+          </div>
+          <pre><code id="code-content"></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- BibTeX -->
+    <section class="section" id="citation">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Citation</div>
+            <h2>BibTeX</h2>
+          </div>
+        </div>
+        <div class="code-box">
+          <div class="code-bar">
+            <span class="code-tab active" style="cursor:default;">du2026rmrvla</span>
+            <button class="copy-btn" id="btn-copy-bib" type="button">Copy BibTeX</button>
+          </div>
+          <pre><code id="bib-content">@article{du2026rmrvla,
+  title   = {RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models},
+  author  = {Du, Yiheng and Tian, Jingqi and Jiang, Xu and Zhang, Jiexuan and Wang, Shuyu and Tang, Zecheng and Zhang, Jian},
+  journal = {arXiv preprint arXiv:2611.30145},
+  year    = {2026}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <a href="https://arxiv.org/abs/2611.30145" target="_blank" rel="noopener">arXiv:2611.30145</a> &middot;
+      <a href="https://github.com/Ideny42/RMR-VLA" target="_blank" rel="noopener">Code</a> &middot;
+      <a href="https://huggingface.co/Ideny/RMR-VLA-RoboMME" target="_blank" rel="noopener">RoboMME weights</a> &middot;
+      <a href="https://huggingface.co/Ideny/RMR-VLA-LIBERO-Mem" target="_blank" rel="noopener">LIBERO-Mem weights</a>
+      &middot; Released under Apache-2.0.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

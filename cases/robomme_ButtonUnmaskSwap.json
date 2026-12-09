@@ -1,0 +1,823 @@
+{
+  "id": "robomme_ButtonUnmaskSwap",
+  "benchmark": "robomme",
+  "benchmark_label": "RoboMME",
+  "task": "ButtonUnmaskSwap",
+  "category": "Permanence",
+  "subtitle": "Object Permanence & Swap Tracking",
+  "instruction": "first press both buttons on the table, then pick up the container hiding the blue cube, finally pick up another container hiding the green cube",
+  "episode": 0,
+  "split": "test",
+  "difficulty": "easy",
+  "success": true,
+  "exec_start": 0,
+  "total_frames": 924,
+  "fps": 30,
+  "frame_stride": 2,
+  "video": "cases/robomme_ButtonUnmaskSwap.mp4",
+  "poster": "cases/robomme_ButtonUnmaskSwap_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; left button <60,109>; right button <63,155>; red cube <103,173>; green cube <120,127>; blue cube <106,77>",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; left button <60,109>; right button <63,155>; red cube <103,173>; green cube <120,127>; blue cube <106,77>",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 32,
+      "phase": "act",
+      "observation": "still",
+      "event": "cover#1 cups over cubes",
+      "memory": "step 0; left button <60,109>; right button <63,155>; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 48,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; left button <60,109>; right button <63,155>; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 64,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; left button <60,109>; right button <63,155>; slot1 <104,76> blue; slot2 <118,127> green swapping; slot3 <100,175> red swapping",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 80,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "none",
+      "memory": "step 0; left button <60,109>; right button <63,155>; slot1 <104,76> blue; slot2 <118,127> green swapping; slot3 <100,175> red swapping",
+      "subgoal": "press the first button at <63,155> until pressed",
+      "coords": [
+        [
+          63,
+          155
+        ]
+      ]
+    },
+    {
+      "frame": 96,
+      "phase": "act",
+      "observation": "done: pressed right button; moving slot2, slot3",
+      "event": "none",
+      "memory": "step 1; left button <60,109>; right button <66,155> pressed; slot1 <104,76> blue; slot2 <118,127> green swapping; slot3 <100,175> red swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 112,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "none",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> green swapping; slot3 <100,175> red swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 128,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "none",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> green swapping; slot3 <100,175> red swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 144,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "swap#2 slot2-slot3",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> red swapping; slot3 <100,175> green swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 160,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "none",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> red swapping; slot3 <100,175> green swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 176,
+      "phase": "act",
+      "observation": "moving slot2, slot3",
+      "event": "none",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> red swapping; slot3 <100,175> green swapping",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 192,
+      "phase": "act",
+      "observation": "settled slot2, slot3",
+      "event": "swap#3 slot2-slot3",
+      "memory": "step 1; left button <60,109>; right button <63,155> pressed; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "press the second button at <60,109> until pressed",
+      "coords": [
+        [
+          60,
+          109
+        ]
+      ]
+    },
+    {
+      "frame": 208,
+      "phase": "act",
+      "observation": "done: pressed left button",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 224,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 240,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 256,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 272,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 288,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 304,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 320,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 336,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 352,
+      "phase": "act",
+      "observation": "grasped slot1",
+      "event": "none",
+      "memory": "step 2; slot1 <104,76> blue held; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <104,76> that hides the blue cube until picked up",
+      "coords": [
+        [
+          104,
+          76
+        ]
+      ]
+    },
+    {
+      "frame": 368,
+      "phase": "act",
+      "observation": "done: picked up slot1",
+      "event": "none",
+      "memory": "step 3; slot1 <104,76> blue held; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "put down the container until put down",
+      "coords": []
+    },
+    {
+      "frame": 384,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 3; slot1 <104,76> blue held; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "put down the container until put down",
+      "coords": []
+    },
+    {
+      "frame": 400,
+      "phase": "act",
+      "observation": "done: put down; released slot1",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 416,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 432,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 448,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 464,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 480,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 496,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 512,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 528,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 544,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 560,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 576,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 592,
+      "phase": "act",
+      "observation": "moving slot2",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 608,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 624,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 640,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 656,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 672,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 688,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 704,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 720,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 736,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 752,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 768,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 784,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 800,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 816,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 832,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 848,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 864,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 880,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 896,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 912,
+      "phase": "act",
+      "observation": "grasped slot2",
+      "event": "none",
+      "memory": "step 4; slot1 <104,76> blue; slot2 <118,127> green held; slot3 <100,175> red",
+      "subgoal": "pick up the container at <118,127> that hides the green cube until picked up",
+      "coords": [
+        [
+          118,
+          127
+        ]
+      ]
+    }
+  ]
+}

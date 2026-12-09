@@ -1,0 +1,573 @@
+{
+  "id": "robomme_VideoRepick",
+  "benchmark": "robomme",
+  "benchmark_label": "RoboMME",
+  "task": "VideoRepick",
+  "category": "Reference",
+  "subtitle": "Visual Reference & Target Recall",
+  "instruction": "watch the video carefully, then repeatedly pick up and put down the same block that was previously picked up for three times, finally put it down and press the button to stop",
+  "episode": 0,
+  "split": "test",
+  "difficulty": "easy",
+  "success": true,
+  "exec_start": 257,
+  "total_frames": 740,
+  "fps": 30,
+  "frame_stride": 2,
+  "video": "cases/robomme_VideoRepick.mp4",
+  "poster": "cases/robomme_VideoRepick_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 16,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 32,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 48,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 64,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 80,
+      "phase": "watch",
+      "observation": "grasped cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <107,117> held; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 96,
+      "phase": "watch",
+      "observation": "shown: pick up the cube",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <94,115> held moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 112,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <81,112> held moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 128,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <105,116> held; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 144,
+      "phase": "watch",
+      "observation": "released cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <104,116>; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 160,
+      "phase": "watch",
+      "observation": "shown: drop the cube on the table",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <103,116>; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 176,
+      "phase": "watch",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <103,116>; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 192,
+      "phase": "watch",
+      "observation": "moving cube_A, cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <103,116> moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 208,
+      "phase": "watch",
+      "observation": "moving cube_B, cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <89,113> moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 224,
+      "phase": "watch",
+      "observation": "moving cube_B, cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <81,123> moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 240,
+      "phase": "watch",
+      "observation": "moving cube_A, cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140> moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 256,
+      "phase": "watch",
+      "observation": "moving cube_B, cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140> moving; target cube_C; repicked 0 of 3",
+      "subgoal": "watch",
+      "coords": []
+    },
+    {
+      "frame": 257,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 273,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 289,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 305,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 321,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 337,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 353,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 369,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 385,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 401,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <82,140>; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 417,
+      "phase": "act",
+      "observation": "grasped cube_C",
+      "event": "none",
+      "memory": "step 0; button <62,131>; cube_C <80,140> held moving; target cube_C; repicked 0 of 3",
+      "subgoal": "pick up the correct cube at <82,140> for the first time until picked up",
+      "coords": [
+        [
+          82,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 433,
+      "phase": "act",
+      "observation": "done: picked up cube_C",
+      "event": "none",
+      "memory": "step 1; button <62,131>; cube_C <51,144> held moving; target cube_C; repicked 0 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 449,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; button <62,131>; cube_C <71,141> held moving; target cube_C; repicked 0 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 465,
+      "phase": "act",
+      "observation": "done: put down; released cube_C",
+      "event": "none",
+      "memory": "step 2; button <62,131>; cube_C <85,140>; target cube_C; repicked 1 of 3",
+      "subgoal": "pick up the correct cube at <85,140> for the second time until picked up",
+      "coords": [
+        [
+          85,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 481,
+      "phase": "act",
+      "observation": "grasped cube_C",
+      "event": "none",
+      "memory": "step 2; button <62,131>; cube_C <81,141> held moving; target cube_C; repicked 1 of 3",
+      "subgoal": "pick up the correct cube at <85,140> for the second time until picked up",
+      "coords": [
+        [
+          85,
+          140
+        ]
+      ]
+    },
+    {
+      "frame": 497,
+      "phase": "act",
+      "observation": "done: picked up cube_C",
+      "event": "none",
+      "memory": "step 3; button <62,131>; cube_C <52,145> held moving; target cube_C; repicked 1 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 513,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 3; button <62,131>; cube_C <79,142> held moving; target cube_C; repicked 1 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 529,
+      "phase": "act",
+      "observation": "done: put down; released cube_C",
+      "event": "none",
+      "memory": "step 4; button <62,131>; cube_C <86,141>; target cube_C; repicked 2 of 3",
+      "subgoal": "pick up the correct cube at <86,141> for the third time until picked up",
+      "coords": [
+        [
+          86,
+          141
+        ]
+      ]
+    },
+    {
+      "frame": 545,
+      "phase": "act",
+      "observation": "grasped cube_C",
+      "event": "none",
+      "memory": "step 4; button <62,131>; cube_C <84,141> held; target cube_C; repicked 2 of 3",
+      "subgoal": "pick up the correct cube at <86,141> for the third time until picked up",
+      "coords": [
+        [
+          86,
+          141
+        ]
+      ]
+    },
+    {
+      "frame": 561,
+      "phase": "act",
+      "observation": "done: picked up cube_C",
+      "event": "none",
+      "memory": "step 5; button <62,131>; cube_C <59,144> held moving; target cube_C; repicked 2 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 577,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 5; button <62,131>; cube_C <86,140> held; target cube_C; repicked 2 of 3",
+      "subgoal": "put it down until put down",
+      "coords": []
+    },
+    {
+      "frame": 593,
+      "phase": "act",
+      "observation": "done: put down; released cube_C",
+      "event": "none",
+      "memory": "step 6; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button to finish until pressed",
+      "coords": []
+    },
+    {
+      "frame": 609,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 625,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 641,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 657,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 673,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 689,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 705,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 721,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    },
+    {
+      "frame": 737,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 7; button <62,131>; cube_C <85,141>; target cube_C; repicked 3 of 3",
+      "subgoal": "press the button at <66,130> to finish until pressed",
+      "coords": [
+        [
+          66,
+          130
+        ]
+      ]
+    }
+  ]
+}

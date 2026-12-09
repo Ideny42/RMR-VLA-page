@@ -1,0 +1,12 @@
+{
+  "cases": [
+    "robomme_ButtonUnmaskSwap.json",
+    "robomme_VideoRepick.json",
+    "robomme_BinFill.json",
+    "robomme_PatternLock.json",
+    "liberomem_t06_repeat7.json",
+    "liberomem_t07_swap2.json",
+    "liberomem_t08_rotate3.json",
+    "liberomem_t10_empty_basket.json"
+  ]
+}

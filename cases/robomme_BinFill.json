@@ -1,0 +1,497 @@
+{
+  "id": "robomme_BinFill",
+  "benchmark": "robomme",
+  "benchmark_label": "RoboMME",
+  "task": "BinFill",
+  "category": "Counting",
+  "subtitle": "Multi-Object Counting & Completion",
+  "instruction": "put one red cube into the bin, then press the button to stop",
+  "episode": 0,
+  "split": "test",
+  "difficulty": "easy",
+  "success": true,
+  "exec_start": 0,
+  "total_frames": 534,
+  "fps": 30,
+  "frame_stride": 2,
+  "video": "cases/robomme_BinFill.mp4",
+  "poster": "cases/robomme_BinFill_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 32,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 48,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 64,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 80,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 96,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 112,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 128,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 144,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 160,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 176,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 192,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 208,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 224,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 240,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 256,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 272,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89>; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 288,
+      "phase": "act",
+      "observation": "grasped red cube 1",
+      "event": "none",
+      "memory": "step 0; button <61,120>; bin <117,149>; red cube 1 <75,89> held; red 0 of 1 in bin",
+      "subgoal": "pick up the first red cube at <75,89> until picked up",
+      "coords": [
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    {
+      "frame": 304,
+      "phase": "act",
+      "observation": "done: picked up red cube 1",
+      "event": "none",
+      "memory": "step 1; button <61,120>; bin <117,149>; red cube 1 <75,89> held; red 0 of 1 in bin",
+      "subgoal": "put it into the bin at <117,149> until put down",
+      "coords": [
+        [
+          117,
+          149
+        ]
+      ]
+    },
+    {
+      "frame": 320,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; button <61,120>; bin <117,149>; red cube 1 <75,89> held; red 0 of 1 in bin",
+      "subgoal": "put it into the bin at <117,149> until put down",
+      "coords": [
+        [
+          117,
+          149
+        ]
+      ]
+    },
+    {
+      "frame": 336,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; button <61,120>; bin <117,149>; red cube 1 <75,89> held; red 0 of 1 in bin",
+      "subgoal": "put it into the bin at <117,149> until put down",
+      "coords": [
+        [
+          117,
+          149
+        ]
+      ]
+    },
+    {
+      "frame": 352,
+      "phase": "act",
+      "observation": "released red cube 1",
+      "event": "none",
+      "memory": "step 1; button <61,120>; bin <117,149>; red 0 of 1 in bin",
+      "subgoal": "put it into the bin at <117,149> until put down",
+      "coords": [
+        [
+          117,
+          149
+        ]
+      ]
+    },
+    {
+      "frame": 368,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 384,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 400,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 416,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 432,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 448,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 464,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 480,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 496,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 512,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    },
+    {
+      "frame": 528,
+      "phase": "act",
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; button <61,120>; bin <117,149>; red 1 of 1 in bin",
+      "subgoal": "press the button at <61,120> until pressed",
+      "coords": [
+        [
+          61,
+          120
+        ]
+      ]
+    }
+  ]
+}

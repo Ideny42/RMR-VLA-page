@@ -1,0 +1,345 @@
+{
+  "id": "liberomem_t10_empty_basket",
+  "benchmark": "libero_mem",
+  "benchmark_label": "LIBERO-Mem",
+  "task": "Task 10 (Empty Basket)",
+  "category": "Spatial Reference",
+  "subtitle": "Spatial Memory & Empty Basket Selection",
+  "instruction": "put the cream cheese in the nearest basket and place the empty basket in the center",
+  "episode": 102,
+  "split": "unseen",
+  "difficulty": "unseen layout",
+  "success": true,
+  "exec_start": 0,
+  "total_frames": 390,
+  "fps": 25,
+  "frame_stride": 2,
+  "video": "cases/liberomem_t10_empty_basket.mp4",
+  "poster": "cases/liberomem_t10_empty_basket_poster.jpg",
+  "trace": [
+    {
+      "frame": 0,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 32,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 48,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 64,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 80,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 0; the cream cheese <174,97>; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "pick up the cream cheese at <174,97> until picked up",
+      "coords": [
+        [
+          174,
+          97
+        ]
+      ]
+    },
+    {
+      "frame": 96,
+      "phase": null,
+      "observation": "done: picked up the cream cheese",
+      "event": "none",
+      "memory": "step 1; the cream cheese <163,94> held; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "put the cream cheese in basket 1 at <134,82> until placed",
+      "coords": [
+        [
+          134,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 112,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; the cream cheese <142,92> held; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "put the cream cheese in basket 1 at <134,82> until placed",
+      "coords": [
+        [
+          134,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 128,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; the cream cheese <114,90> held; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "put the cream cheese in basket 1 at <134,82> until placed",
+      "coords": [
+        [
+          134,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 144,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; the cream cheese <95,73> held; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "put the cream cheese in basket 1 at <134,82> until placed",
+      "coords": [
+        [
+          134,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 160,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 1; the cream cheese <80,77> held; basket 1 <134,82>; basket 2 <133,153>; placed 0 of 2",
+      "subgoal": "put the cream cheese in basket 1 at <134,82> until placed",
+      "coords": [
+        [
+          134,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 176,
+      "phase": null,
+      "observation": "done: put the cream cheese in basket 1",
+      "event": "cover#1 basket 1 covers the cream cheese",
+      "memory": "step 2; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 1 of 2",
+      "subgoal": "pick up basket 2 at <133,153> until picked up",
+      "coords": [
+        [
+          133,
+          153
+        ]
+      ]
+    },
+    {
+      "frame": 192,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 1 of 2",
+      "subgoal": "pick up basket 2 at <133,153> until picked up",
+      "coords": [
+        [
+          133,
+          153
+        ]
+      ]
+    },
+    {
+      "frame": 208,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 1 of 2",
+      "subgoal": "pick up basket 2 at <133,153> until picked up",
+      "coords": [
+        [
+          133,
+          153
+        ]
+      ]
+    },
+    {
+      "frame": 224,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 1 of 2",
+      "subgoal": "pick up basket 2 at <133,153> until picked up",
+      "coords": [
+        [
+          133,
+          153
+        ]
+      ]
+    },
+    {
+      "frame": 240,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 2; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <130,151> held; placed 1 of 2",
+      "subgoal": "pick up basket 2 at <130,151> until picked up",
+      "coords": [
+        [
+          130,
+          151
+        ]
+      ]
+    },
+    {
+      "frame": 256,
+      "phase": null,
+      "observation": "done: picked up basket 2",
+      "event": "none",
+      "memory": "step 3; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <126,152> held; placed 1 of 2",
+      "subgoal": "move basket 2 to the center at <160,137> until placed",
+      "coords": [
+        [
+          160,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 272,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 3; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <143,148> held; placed 1 of 2",
+      "subgoal": "move basket 2 to the center at <160,137> until placed",
+      "coords": [
+        [
+          160,
+          137
+        ]
+      ]
+    },
+    {
+      "frame": 288,
+      "phase": null,
+      "observation": "done: moved basket 2 to the center",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <157,127>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 304,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 320,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 336,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2",
+      "subgoal": "still | Event: none | Memory: step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2 | Subgoal: done",
+      "coords": [
+        [
+          134,
+          82
+        ],
+        [
+          158,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 352,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <158,127>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 368,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    },
+    {
+      "frame": 384,
+      "phase": null,
+      "observation": "still",
+      "event": "none",
+      "memory": "step 4; the cream cheese in basket 1; basket 1 <134,82>; basket 2 <133,153>; placed 2 of 2",
+      "subgoal": "done",
+      "coords": []
+    }
+  ]
+}
