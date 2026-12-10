@@ -41,6 +41,8 @@ The site is served from the repository root of `Ideny42/RMR-VLA-page` via GitHub
 ├── index.html          # Page structure: hero, rollout inspector, method, results, quickstart, BibTeX
 ├── style.css           # Design tokens, layout, and component styles
 ├── app.js              # Inspector logic and benchmark results from arXiv:2611.30145
+├── assets/
+│   └── pku_logo.svg    # Peking University seal used as favicon and header mark
 └── cases/
     ├── manifest.json   # Ordered list of rollout case files
     ├── *.json          # Per-case metadata and synchronized Observation | Event | Memory | Subgoal trace
