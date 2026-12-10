@@ -328,16 +328,8 @@ input:focus-visible {
 .affil-item {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
   font-weight: 500;
   color: var(--ink);
-}
-
-.affil-logo {
-  width: 18px;
-  height: 18px;
-  display: inline-block;
-  flex: none;
 }
 
 .hero-affiliations sup {
